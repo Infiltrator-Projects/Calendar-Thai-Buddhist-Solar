@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `7711da1a3e0e`. See the [current build and test](../README.md#build-and-test).
+
 # Historical Thai Buddhist Solar Calendar — copy validation
 
 ## Completed checks
