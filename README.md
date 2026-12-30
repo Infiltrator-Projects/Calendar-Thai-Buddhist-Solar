@@ -4,6 +4,7 @@ An April start of the civil year preceded Thailand’s move to a January start i
 
 The InfiltratorOS calendar resource `thai-buddhist-solar` implements the rules in the [Historical Thai Buddhist Solar Calendar manual](docs/GUIDE.pdf). The PDF includes the historical convention, calculations, numerical limits, worked examples, vocabulary, public interface, reconstruction procedure, tests and sources.
 
+- [History, cultural use, regional variants and annotated sources](docs/HISTORY.md) · also in the [manual](docs/GUIDE.pdf#page=13) from page 13
 - [Source history](SOURCE.md)
 
 ## Build and verify
