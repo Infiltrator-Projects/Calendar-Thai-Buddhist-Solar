@@ -1,6 +1,6 @@
 # Historical Thai Buddhist Solar Calendar · model
 
-[Complete reference](reference/README.md) · [Rebuild and test](reference/REBUILD.md) · [Coverage register](reference/COVERAGE.md)
+[Reference manual, reconstruction and verification (PDF)](GUIDE.pdf)
 
 An April start of the civil year preceded Thailand’s move to a January start in 1941. The bridge year 2483 consequently has April through December only. Preserving this discontinuity is important for dating records from the first half of the twentieth century.
 
