@@ -23,3 +23,7 @@ The portable resource is `build/Historical Thai Buddhist Solar Calendar.so`. Use
 ## Model boundary
 
 Do not infer that a year move always equals twelve monthly moves. The supported lower endpoint excludes earlier Thai civil and lunar systems.
+
+## Installed files
+
+The portable and native packages install `/System/Libraries/Calendars/Historical Thai Buddhist Solar.so` and `/System/Resources/Manuals/Calendars/Historical Thai Buddhist Solar.pdf`. The package identifier remains `calendar-thai-buddhist-solar`.
